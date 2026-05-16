@@ -1,0 +1,129 @@
+/* =======================
+   ROOT STYLE
+======================= */
+.root {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Segoe UI";
+}
+
+/* =======================
+   TITLE
+======================= */
+#title {
+    -fx-fill: #2c3e50;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+/* =======================
+   TEXT FIELDS
+======================= */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #d0d7de;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #4aa3df;
+    -fx-effect: dropshadow(gaussian, rgba(74,163,223,0.3), 8, 0, 0, 0);
+}
+
+/* =======================
+   BUTTONS (GENERAL)
+======================= */
+.button {
+    -fx-background-color: linear-gradient(to bottom, #4aa3df, #2c82c9);
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 10;
+    -fx-padding: 10 18 10 18;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0, 2, 2);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #4396c0, #1d6b9f);
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 10, 0, 3, 3);
+}
+
+.button:pressed {
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* =======================
+   SPECIAL BUTTONS
+======================= */
+#ok-btn {
+    -fx-background-color: linear-gradient(to bottom, #2ecc71, #27ae60);
+}
+
+#exitbtn {
+    -fx-background-color: linear-gradient(to bottom, #e74c3c, #c0392b);
+}
+
+#exitbtn:hover {
+    -fx-background-color: linear-gradient(to bottom, #c0392b, #962d22);
+}
+
+/* =======================
+   LAYOUT (Spacing)
+======================= */
+.vbox, .hbox {
+    -fx-spacing: 15;
+}
+
+/* =======================
+   TABLE VIEW
+======================= */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+/* HEADER */
+.table-view .column-header {
+    -fx-background-color: #2c82c9;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ROWS */
+.table-row-cell {
+    -fx-background-color: transparent;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #e8f3ff;
+}
+
+/* SELECTED ROW (IMPORTANT 🔥) */
+.table-row-cell:selected {
+    -fx-background-color: linear-gradient(to right, #2c82c9, #1b5f91);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 12, 0, 2, 2);
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+/* CENTER TEXT IN COLUMNS */
+.table-column {
+    -fx-alignment: CENTER;
+}
